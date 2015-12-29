@@ -1,2 +1,1 @@
-
-Home
+[![Gitter chat](https://badges.gitter.im/tonypujals/tonypujals.github.io.png)](https://gitter.im/tonypujals/tonypujals.github.io "Gitter chat")
